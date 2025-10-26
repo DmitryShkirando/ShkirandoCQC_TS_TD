@@ -50,6 +50,7 @@ export class HomePage extends BasePage {
 
   async clickTopSellersTab(): Promise<void> {
     await this.page.keyboard.down('End'); //need for full page generation
+    await this.locators.topSellectTab.scrollIntoViewIfNeeded();
     await this.locators.topSellectTab.click();
   }
 
