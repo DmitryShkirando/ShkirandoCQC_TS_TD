@@ -2,7 +2,13 @@
   "name": "cqc",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "tests:chromium:ru": "npx playwright test --project=russian-chromium",
+    "tests:chromium:en": "npx playwright test --project=english-chromium",
+    "tests:firefox:ru": "npx playwright test --project=russian-firefox",
+    "tests:firefox:en": "npx playwright test --project=english-firefox",
+    "tests:all": "npx playwright test"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

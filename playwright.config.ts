@@ -35,14 +35,55 @@ export default defineConfig({
   /* Configure projects for major browsers */
   projects: [
     {
-      name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      name: 'english-chromium',
+      use: {
+        ...devices['Desktop Chrome'],
+        locale: 'en-US',
+        extraHTTPHeaders: {
+          'Accept-Language': 'en-US,en;q=0.9',
+        },
+      },
     },
 
     {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
+      name: 'russian-chromium',
+      use: {
+        ...devices['Desktop Chrome'],
+        locale: 'ru-RU',
+        extraHTTPHeaders: {
+          'Accept-Language': 'ru-RU,ru;q=0.9',
+        },
+      },
     },
+    {
+      name: 'english-firefox',
+      use: {
+        ...devices['Desktop Firefox'],
+        locale: 'en-US',
+        extraHTTPHeaders: {
+          'Accept-Language': 'en-US,en;q=0.9',
+        },
+      },
+    },
+    {
+      name: 'russian-firefox',
+      use: {
+        ...devices['Desktop Firefox'],
+        locale: 'ru-RU',
+        extraHTTPHeaders: {
+          'Accept-Language': 'ru-RU,ru;q=0.9',
+        },
+      },
+    },
+    // {
+    //   name: 'chromium',
+    //   use: { ...devices['Desktop Chrome'] },
+    // },
+
+    // {
+    //   name: 'firefox',
+    //   use: { ...devices['Desktop Firefox'] },
+    // },
 
     // {
     //   name: 'webkit',

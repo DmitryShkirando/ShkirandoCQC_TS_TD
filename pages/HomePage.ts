@@ -57,8 +57,4 @@ export class HomePage extends BasePage {
   async clickInstallSteamButtonOnMainPage(): Promise<void> {
     await this.locators.installSteamButtonOnMainPage.click();
   }
-
-  async getTopSellerGames(): Promise<void> {
-    // await this.locators.installSteamButtonOnMainPage.click();
-  }
 }

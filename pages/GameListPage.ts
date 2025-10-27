@@ -1,7 +1,7 @@
-import { Locator, Page } from '@playwright/test';
+import { Page } from '@playwright/test';
 import { BasePage } from './BasePage';
 import { GameListLocators } from './GameListLocators';
-import { Game, GameModel } from '../models/game.model';
+import { Game } from '../models/game.model';
 
 export class GameListPage extends BasePage {
   locators: GameListLocators;
